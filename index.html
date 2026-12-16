@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1e9" />
+    <title>安佑宫遗物 · 位置拼图</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/anyougong.css" />
+    <script src="/anyougong.js" defer></script>
+  </head>
+  <body class="anyou-page">
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="/" aria-label="安佑宫遗物拼图首页">
+          <span class="wordmark-seal" aria-hidden="true">安</span>
+          <span>安佑宫</span>
+        </a>
+        <p>圆明园 · 遗物拼图</p>
+      </header>
+
+      <main class="puzzle-layout">
+        <section class="board-column" aria-label="安佑宫中轴线位置拼图">
+          <div class="board-heading">
+            <span>中轴线引导图</span>
+            <span id="puzzle-progress">已归位 0 / 5</span>
+          </div>
+          <div class="puzzle-board" id="puzzle-board">
+            <img
+              class="axis-plan"
+              src="/images/anyou-axis-plan.webp"
+              alt="安佑宫中轴线引导底图，五件遗物需要放回图中对应位置"
+              width="1279"
+              height="2213"
+              draggable="false"
+              fetchpriority="high"
+            />
+            <span class="hint-marker marker-red" data-marker="huabiao-left" style="--x: 30.74%; --y: 90.64%; --size: 10%" aria-hidden="true"></span>
+            <span class="hint-marker marker-red" data-marker="huabiao-right" style="--x: 65.61%; --y: 89.61%; --size: 10%" aria-hidden="true"></span>
+            <span class="hint-marker marker-blue" data-marker="qilin-left" style="--x: 39.15%; --y: 22.73%; --size: 12%" aria-hidden="true"></span>
+            <span class="hint-marker marker-blue" data-marker="qilin-right" style="--x: 60.76%; --y: 22.50%; --size: 12%" aria-hidden="true"></span>
+            <span class="hint-marker marker-orange" data-marker="danchi" style="--x: 49.58%; --y: 27.39%; --size: 12%" aria-hidden="true"></span>
+          </div>
+          <p class="board-caption">归位后，点击图中的贴纸阅读故事</p>
+        </section>
+
+        <section class="puzzle-panel" aria-labelledby="puzzle-title">
+          <p class="story-index">位置拼图</p>
+          <h1 id="puzzle-title">帮助文物们回家！</h1>
+          <p class="puzzle-lead">把五件文物拖到引导图中的对应位置吧。如果找不到，可以使用提示哟！</p>
+
+          <div class="sticker-grid" aria-label="五件可拖动贴纸">
+            <article class="sticker-card" data-card="huabiao-left">
+              <div class="sticker-home">
+                <button class="puzzle-piece" type="button" data-piece="huabiao-left" aria-label="拖动华表一到图中对应位置，按回车可自动放置">
+                  <img src="/images/anyou-huabiao-left.webp" alt="华表一" width="197" height="557" draggable="false" />
+                </button>
+              </div>
+              <div class="sticker-meta">
+                <span>华表 · 一</span>
+                <button class="hint-button" type="button" data-hint="huabiao-left">位置小贴士</button>
+              </div>
+            </article>
+
+            <article class="sticker-card" data-card="huabiao-right">
+              <div class="sticker-home">
+                <button class="puzzle-piece" type="button" data-piece="huabiao-right" aria-label="拖动华表二到图中对应位置，按回车可自动放置">
+                  <img src="/images/anyou-huabiao-right.webp" alt="华表二" width="171" height="481" draggable="false" />
+                </button>
+              </div>
+              <div class="sticker-meta">
+                <span>华表 · 二</span>
+                <button class="hint-button" type="button" data-hint="huabiao-right">位置小贴士</button>
+              </div>
+            </article>
+
+            <article class="sticker-card" data-card="qilin-left">
+              <div class="sticker-home">
+                <button class="puzzle-piece" type="button" data-piece="qilin-left" aria-label="拖动石麒麟一到图中对应位置，按回车可自动放置">
+                  <img src="/images/anyou-qilin-left.webp" alt="石麒麟一" width="363" height="550" draggable="false" />
+                </button>
+              </div>
+              <div class="sticker-meta">
+                <span>石麒麟 · 一</span>
+                <button class="hint-button" type="button" data-hint="qilin-left">位置小贴士</button>
+              </div>
+            </article>
+
+            <article class="sticker-card" data-card="qilin-right">
+              <div class="sticker-home">
+                <button class="puzzle-piece" type="button" data-piece="qilin-right" aria-label="拖动石麒麟二到图中对应位置，按回车可自动放置">
+                  <img src="/images/anyou-qilin-right.webp" alt="石麒麟二" width="380" height="547" draggable="false" />
+                </button>
+              </div>
+              <div class="sticker-meta">
+                <span>石麒麟 · 二</span>
+                <button class="hint-button" type="button" data-hint="qilin-right">位置小贴士</button>
+              </div>
+            </article>
+
+            <article class="sticker-card" data-card="danchi">
+              <div class="sticker-home">
+                <button class="puzzle-piece" type="button" data-piece="danchi" aria-label="拖动丹墀到图中对应位置，按回车可自动放置">
+                  <img src="/images/anyou-danchi.webp" alt="丹墀" width="354" height="610" draggable="false" />
+                </button>
+              </div>
+              <div class="sticker-meta">
+                <span>丹墀</span>
+                <button class="hint-button" type="button" data-hint="danchi">位置小贴士</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="puzzle-footer">
+            <p class="puzzle-message" id="puzzle-message" role="status" aria-live="polite">选择一件贴纸，开始拼图。</p>
+            <button class="reset-button" id="reset-button" type="button">重新拼图</button>
+          </div>
+          <p class="completion-note" id="completion-note" hidden>五件遗物已归位。点击图中的贴纸，读一读它们的故事。</p>
+        </section>
+      </main>
+    </div>
+
+    <div class="completion-celebration" id="completion-celebration" role="status" aria-live="polite" aria-atomic="true" hidden>
+      <p>太棒啦！点击每一件文物，了解它们的故事吧！</p>
+    </div>
+
+    <dialog class="story-dialog" id="story-dialog" aria-labelledby="story-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="关闭故事卡片">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" /></svg>
+      </button>
+      <p class="dialog-kicker">安佑宫遗物</p>
+      <h2 id="story-title"></h2>
+      <div class="story-copy" id="story-copy"></div>
+      <figure class="story-figure" id="story-figure" hidden>
+        <img src="/images/anyou-huabiao-1925.webp" alt="燕京大学华表竖立过程" width="932" height="688" draggable="false" />
+        <figcaption>燕京大学华表竖立过程，耶鲁大学神学院图书馆藏图</figcaption>
+      </figure>
+    </dialog>
+  </body>
+</html>
